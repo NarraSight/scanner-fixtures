@@ -1,0 +1,79 @@
+{
+  "site": "NarraSight scanner fixtures (invented .example content)",
+  "base": "https://narrasight.github.io/scanner-fixtures/",
+  "version": 1,
+  "findings": [
+    {
+      "id": "home-loaf",
+      "page": "index.html",
+      "src": "images/sourdough-loaf.svg",
+      "locator": "#home-loaf",
+      "alt": null,
+      "finding": "missing_alt",
+      "expected": "An image with no alt attribute at all: should be reported as missing alternative text."
+    },
+    {
+      "id": "home-croissants",
+      "page": "index.html",
+      "src": "images/croissant-tray.svg",
+      "locator": "#home-croissants",
+      "alt": "A tray of golden croissants cooling on a rack",
+      "finding": "none",
+      "expected": "Control: a good, specific description. Nothing should be reported."
+    },
+    {
+      "id": "bread-rye",
+      "page": "bread.html",
+      "src": "images/IMG_0042.svg",
+      "locator": "#bread-rye",
+      "alt": "IMG_0042.svg",
+      "finding": "file_name_alt",
+      "expected": "Alt text that is just the file name: should be reported as suspicious or redundant alternative text."
+    },
+    {
+      "id": "bread-divider",
+      "page": "bread.html",
+      "src": "images/wheat-divider.svg",
+      "locator": "#bread-divider",
+      "alt": "Decorative wheat border divider image",
+      "finding": "decorative_with_alt",
+      "expected": "A purely decorative divider given alt text: it should have empty alt (alt=\"\"). Reported as a decorative image with alt text, or as redundant or suspicious alt."
+    },
+    {
+      "id": "visit-map",
+      "page": "visit.html",
+      "src": "images/map-thumbnail.svg",
+      "locator": "#visit-map",
+      "alt": "",
+      "finding": "linked_image_no_text",
+      "expected": "A linked image with empty alt and no other text in the link: the link has no accessible name. Should be reported as an empty link or a linked image missing alternative text."
+    },
+    {
+      "id": "visit-divider",
+      "page": "visit.html",
+      "src": "images/wheat-divider-correct.svg",
+      "locator": "#visit-divider",
+      "alt": "",
+      "finding": "none",
+      "expected": "Control: a decorative divider correctly given empty alt. Nothing should be reported."
+    },
+    {
+      "id": "about-shop",
+      "page": "about.html",
+      "src": "images/shop-front.svg",
+      "locator": "#about-shop",
+      "alt": "The bakery's blue shop front on a cobbled street",
+      "finding": "none",
+      "expected": "Control: a good description. Nothing should be reported."
+    },
+    {
+      "id": "about-baker",
+      "page": "about.html",
+      "src": "images/baker-portrait.svg",
+      "locator": "#about-baker",
+      "alt": null,
+      "finding": "missing_alt",
+      "expected": "A second image with no alt attribute, so a scanner's count of missing alt can be checked (two on the site)."
+    }
+  ]
+}
